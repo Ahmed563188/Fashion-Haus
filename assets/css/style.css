@@ -1,15 +1,10 @@
 :root {
     --primary: #4F46E5;
-    /* Indigo 600 */
     --primary-700: #4338CA;
-    /* Indigo 700 */
     --bg: #F5F7FF;
-    /* light bluish background */
     --muted: #F6F7FB;
     --text: #0F172A;
-    /* slate-900 */
     --sub: #64748B;
-    /* slate-500 */
     --card: #FFFFFF;
     --ring: rgba(79, 70, 229, .25);
     --radius: 20px;
