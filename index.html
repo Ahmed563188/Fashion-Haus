@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Modern Landing - GeekFolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+    <!-- Top bar -->
+    <header class="header">
+        <div class="container nav">
+            <a class="brand" href="#">
+                <span class="brand-badge">G</span>
+                <span class="brand-text">GeekFolio</span>
+            </a>
+
+            <button class="nav-toggle" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="menu">
+                <a href="#articles">Articles</a>
+                <a href="#features">Features</a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="#clients">Clients</a>
+                <a href="#blog">Blog</a>
+            </nav>
+
+            <a class="btn btn-primary nav-cta" href="#cta">Get started</a>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-copy">
+                <h1>We build the future with bold ideas</h1>
+                <p>A platform that helps your team create and execute—from planning to launch—with a clean, friendly
+                    experience.</p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="#cta">Try free</a>
+                    <a class="btn btn-light" href="#features">Learn more</a>
+                </div>
+            </div>
+            <div class="hero-media card">
+                <img src="assets/images/solesavy-ur0-4ibMm54-unsplash 1.png" alt="Hero image" />
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest articles -->
+    <section id="articles" class="section">
+        <div class="container">
+            <div class="section-head">
+                <h2>Latest articles</h2>
+                <a class="link" href="#">View all</a>
+            </div>
+
+            <div class="grid-2">
+                <a class="card card-article tall" href="#">
+                    <img src="https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb?q=80&w=1200&auto=format&fit=crop"
+                        alt="">
+                    <div class="card-body">
+                        <span class="tag">Productivity</span>
+                        <h3>Be truly productive, not just busy</h3>
+                        <p>Practical ways to focus on what matters and deliver real results.</p>
+                    </div>
+                </a>
+
+                <div class="stack">
+                    <a class="card card-article" href="#">
+                        <img src="https://images.unsplash.com/photo-1520975916090-3105956dac38?q=80&w=1200&auto=format&fit=crop"
+                            alt="">
+                        <div class="card-body">
+                            <span class="tag">Creativity</span>
+                            <h3>How to stay creative under pressure</h3>
+                            <p>Quick mental tools to spark ideas when time is tight.</p>
+                        </div>
+                    </a>
+
+                    <div class="cta-inline card" id="cta">
+                        <div>
+                            <h3>Power up your team</h3>
+                            <p>Flexible plans, quick setup, and stellar support.</p>
+                        </div>
+                        <a class="btn btn-primary" href="#">Start free</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Logos / Integrations -->
+    <section id="features" class="section muted">
+        <div class="container logos">
+            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/slack.svg" alt="Slack">
+            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/trello.svg" alt="Trello">
+            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/figma.svg" alt="Figma">
+            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/notion.svg" alt="Notion">
+            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/github.svg" alt="GitHub">
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="section">
+        <div class="container">
+            <div class="section-head">
+                <h2>What users say</h2>
+            </div>
+
+            <div class="grid-3">
+                <div class="testimonial card">
+                    <div class="user">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=200&auto=format&fit=crop"
+                            alt="">
+                        <div><strong>Sarah</strong><span>Product Manager</span></div>
+                    </div>
+                    <p>Clean UI, massive time-saver, and real results from week one.</p>
+                </div>
+                <div class="testimonial card">
+                    <div class="user">
+                        <img src="https://images.unsplash.com/photo-1502685104226-ee32379fefbe?q=80&w=200&auto=format&fit=crop"
+                            alt="">
+                        <div><strong>Ahmed</strong><span>Entrepreneur</span></div>
+                    </div>
+                    <p>Seamless integrations with our stack and super-fast support.</p>
+                </div>
+                <div class="testimonial card">
+                    <div class="user">
+                        <img src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?q=80&w=200&auto=format&fit=crop"
+                            alt="">
+                        <div><strong>Layla</strong><span>Marketing Lead</span></div>
+                    </div>
+                    <p>Clear reporting and easier collaboration across the team.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature image banner -->
+    <section class="section">
+        <div class="container">
+            <a class="feature-banner card" href="#">
+                <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=1600&auto=format&fit=crop"
+                    alt="">
+                <div class="overlay">
+                    <h3>Case study: Double productivity in 30 days</h3>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Clients -->
+    <section id="clients" class="section muted">
+        <div class="container client-logos">
+            <span class="client">adidas</span>
+            <span class="client">nike</span>
+            <span class="client">kia</span>
+            <span class="client">sony</span>
+            <span class="client">louis vuitton</span>
+        </div>
+    </section>
+
+    <!-- Blog and newsletter -->
+    <section id="blog" class="section">
+        <div class="container grid-2">
+            <a class="card card-article" href="#">
+                <img src="https://images.unsplash.com/photo-1472220625704-91e1462799b2?q=80&w=1200&auto=format&fit=crop"
+                    alt="">
+                <div class="card-body">
+                    <span class="tag">Management</span>
+                    <h3>5 habits of high‑performing teams</h3>
+                    <p>From shorter meetings to sharper goals.</p>
+                </div>
+            </a>
+
+            <div class="newsletter card">
+                <div>
+                    <h3>Subscribe for updates</h3>
+                    <p>Weekly, practical insights. No spam.</p>
+                </div>
+                <form class="newsletter-form" onsubmit="event.preventDefault()">
+                    <input type="email" placeholder="Your email" aria-label="Email">
+                    <button class="btn btn-primary" type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="section muted">
+        <div class="container stats">
+            <div><strong>99.2%</strong><span>Customer satisfaction</span></div>
+            <div><strong>100+</strong><span>Projects managed</span></div>
+            <div><strong>22</strong><span>Integrations</span></div>
+            <div><strong>1.5x</strong><span>Faster launches</span></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="brand-col">
+                <a class="brand" href="#">
+                    <span class="brand-badge">G</span>
+                    <span class="brand-text">GeekFolio</span>
+                </a>
+                <p>A modern collaboration platform that helps your team build great things.</p>
+                <div class="social">
+                    <a href="#" aria-label="X"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                            <path
+                                d="M18.2 2h3.3l-7.2 8.2L23 22h-6.6l-5.2-6.8L5 22H1.7l7.7-8.8L1 2h6.7l4.7 6.2L18.2 2Zm-1.2 18h1.8L7.1 4H5.1L17 20Z" />
+                        </svg></a>
+                    <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="22" height="22"
+                            fill="currentColor">
+                            <path
+                                d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM0 8.98h5V24H0V8.98zM8 8.98h4.8v2.05h.07c.67-1.26 2.3-2.6 4.73-2.6 5.06 0 6 3.33 6 7.66V24h-5v-6.52c0-1.56-.03-3.56-2.17-3.56-2.17 0-2.5 1.7-2.5 3.45V24H8V8.98z" />
+                        </svg></a>
+                </div>
+            </div>
+
+            <div class="links">
+                <strong>Product</strong>
+                <a href="#">Features</a>
+                <a href="#">Pricing</a>
+                <a href="#">Integrations</a>
+            </div>
+            <div class="links">
+                <strong>Company</strong>
+                <a href="#">About</a>
+                <a href="#">Careers</a>
+                <a href="#">Contact</a>
+            </div>
+            <div class="links">
+                <strong>Support</strong>
+                <a href="#">FAQ</a>
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+            </div>
+        </div>
+
+        <div class="container footer-foot">
+            <span>© 2025 GeekFolio</span>
+            <span>Designed inspired by the provided reference</span>
+        </div>
+    </footer>
+</body>
+
+</html>
